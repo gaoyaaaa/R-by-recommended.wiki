@@ -31,4 +31,9 @@ data sources-data warehouses/data marts-dataexploration-data mining-data present
 
 R是一套完整的数据处理、计算和制图软件系统。其功能包括：数据储存和处理系统；数组运算工具（其向量、矩阵运算方面功能尤其强大）；完整连贯的统计分析工具；优秀的统计制图功能；简便而强大的编程语言；可操纵数据的输入和输出，可实现分支、循环、用户可自定义功能
 
-
+创建向量和矩阵
+函数c(),length(),mode(),rbind(),cbind()
+rbind和cbind对数据结构并没有什么要求。
+函数mean(),sum(),min(),max(),var(),sd(),prod()
+prod()连乘
+seq()产生等差数列，允许出现一个参数by 或者是length，两个参数不能同时出现。
