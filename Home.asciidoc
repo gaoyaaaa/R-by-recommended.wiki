@@ -37,3 +37,5 @@ rbind和cbind对数据结构并没有什么要求。
 函数mean(),sum(),min(),max(),var(),sd(),prod()
 prod()连乘
 seq()产生等差数列，允许出现一个参数by 或者是length，两个参数不能同时出现。
+
+
